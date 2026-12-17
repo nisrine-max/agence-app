@@ -19,7 +19,7 @@
 --bg:light-dark(#f7f2e9,#1d1f1b);--card:light-dark(#fffdf8,#262a25);--ink:light-dark(#2b2a26,#efe9dd);--mute:light-dark(#6f6a5f,#a8a395);--line:light-dark(#e6dfd0,#3a3f38);
 --sage:light-dark(#56735a,#a9c7a9);--sage2:light-dark(#7d9a7e,#86a687);--sagebg:light-dark(#e4ebdf,#2c3a2d);
 --rose:light-dark(#b8566c,#eaa3b2);--rose2:light-dark(#d98a9b,#d98a9b);--rosebg:light-dark(#f6e1e3,#3d2a2e);
---serif:"Instrument Serif",Georgia,serif;--sans:Figtree,system-ui,sans-serif;--r:16px;
+--olive:light-dark(#4a5b1c,#b9cf9a);--serif:"Instrument Serif",Georgia,serif;--sans:Figtree,system-ui,sans-serif;--r:16px;
 --st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -44,8 +44,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <style>
 header{padding:calc(var(--st) + 14px) 0 6px}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{display:flex;align-items:center;gap:10px;font:400 30px/1 var(--serif)}
-.cap{width:30px;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--sage2) 50%,var(--rose2) 50%);transform:rotate(-30deg);flex:none}
+.logo{display:flex;align-items:center;gap:10px;font:500 19px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--olive)}
+.cap{width:36px;height:36px;flex:none;background:var(--olive);-webkit-mask:url(logo-symbol.png) center/contain no-repeat;mask:url(logo-symbol.png) center/contain no-repeat}
 .hr{display:flex;align-items:center;gap:10px}
 #sync{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px}
 #sync::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage2)}
